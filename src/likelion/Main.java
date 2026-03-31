@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
 
         // 1. 자판기 생성
-        VendingMachine vm = new VendingMachine(4);
+        VendingMachine vm = new VendingMachine(5);
 
         // 2. 음료 추가
         //    Beverage는 추상 클래스라 직접 만들 수 없습니다
@@ -13,6 +13,7 @@ public class Main {
         vm.addBeverage(new Coffee      ("조지아",   1800, 8,  60));
         vm.addBeverage(new EnergyDrink ("레드불",   2500, 3,  1000));
         vm.addBeverage(new EnergyDrink ("몬스터",  2000, 5,  800));
+        vm.addBeverage(new ProteinShake("프로틴 쉐이크", 3500, 4, 25));
 
         // 3. 메뉴 출력 (다형성: 각자 자기 방식으로 출력)
         vm.showMenu();
